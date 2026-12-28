@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signalement Citoyen</string>
+    <string name="municipal_hotline_number">+15550100</string>
+
+    <!-- Login & Register -->
+    <string name="login_title">Portail Signalement Citoyen</string>
+    <string name="login_subtitle">Signalez les incidents locaux et suivez leur résolution</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_full_name">Nom complet</string>
+    <string name="hint_phone">Numéro de téléphone</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_go_register">Créer un compte citoyen</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_about_manual">À propos &amp; Manuel</string>
+    <string name="login_demo_hint">Démo : citizen@city.gov / citizen123 | admin@city.gov / admin123</string>
+    <string name="err_empty_fields">Veuillez remplir tous les champs obligatoires</string>
+    <string name="err_invalid_credentials">E-mail ou mot de passe invalide</string>
+    <string name="err_email_exists">Un compte avec cet e-mail existe déjà</string>
+    <string name="msg_register_success">Compte créé ! Vous pouvez vous connecter.</string>
+    <string name="msg_welcome_user">Bienvenue, %1$s</string>
+
+    <!-- Dashboards -->
+    <string name="citizen_home_title">Mes signalements</string>
+    <string name="admin_dashboard_title">Tableau de bord Administrateur</string>
+    <string name="btn_new_report">Nouveau signalement</string>
+    <string name="btn_logout">Déconnexion</string>
+    <string name="label_filter_status">Filtrer par statut :</string>
+    <string name="empty_reports">Aucun signalement trouvé.</string>
+    <string name="msg_report_created_result">Signalement envoyé avec succès !</string>
+    <string name="msg_report_updated_result">Signalement mis à jour !</string>
+    <string name="msg_report_deleted_result">Signalement supprimé.</string>
+
+    <!-- Create Report -->
+    <string name="create_report_title">Nouveau signalement</string>
+    <string name="hint_report_title">Titre de l\'incident (ex. Lampadaire cassé)</string>
+    <string name="label_category">Catégorie</string>
+    <string name="hint_description">Décrivez le problème en détail</string>
+    <string name="btn_take_photo">Caméra</string>
+    <string name="btn_pick_gallery">Galerie</string>
+    <string name="btn_get_location">Position GPS actuelle</string>
+    <string name="hint_address">Adresse ou description du lieu</string>
+    <string name="label_coordinates">GPS : %1$.5f, %2$.5f</string>
+    <string name="label_coordinates_none">GPS : Non capturé</string>
+    <string name="btn_submit_report">Envoyer le signalement</string>
+    <string name="msg_location_captured">Position GPS enregistrée</string>
+    <string name="msg_location_unavailable">GPS indisponible ; saisissez l\'adresse manuellement</string>
+    <string name="msg_permission_denied">Permission refusée pour cette fonctionnalité</string>
+    <string name="msg_no_app_available">Aucune application compatible trouvée</string>
+
+    <!-- Report Detail -->
+    <string name="report_detail_title">Détails du signalement</string>
+    <string name="label_reported_by">Signalé par : %1$s</string>
+    <string name="label_date">Date : %1$s</string>
+    <string name="label_location">Lieu : %1$s</string>
+    <string name="label_admin_note">Note municipale :</string>
+    <string name="label_no_admin_note">Aucune note municipale pour le moment.</string>
+    <string name="btn_call_municipality">Appeler</string>
+    <string name="btn_share_report">Partager</string>
+    <string name="btn_view_map">Voir sur la carte</string>
+    <string name="admin_section_title">Actions Administrateur</string>
+    <string name="hint_admin_note">Ajouter une note officielle</string>
+    <string name="btn_update_status">Mettre à jour</string>
+    <string name="btn_delete_report">Supprimer</string>
+    <string name="dialog_delete_title">Supprimer le signalement</string>
+    <string name="dialog_delete_message">Voulez-vous vraiment supprimer définitivement ce signalement ?</string>
+    <string name="dialog_confirm">Supprimer</string>
+    <string name="dialog_cancel">Annuler</string>
+    <string name="share_chooser_title">Partager le signalement</string>
+    <string name="share_template">Signalement : %1$s (%2$s)\nStatut : %3$s\nLieu : %4$s\nDétails : %5$s</string>
+
+    <!-- Categories & Statuses -->
+    <string name="cat_road">Voirie / Nid-de-poule</string>
+    <string name="cat_streetlight">Éclairage public</string>
+    <string name="cat_garbage">Déchets / Propreté</string>
+    <string name="cat_water">Fuite d\'eau</string>
+    <string name="cat_other">Autre</string>
+
+    <string name="status_all">Tous</string>
+    <string name="status_pending">En attente</string>
+    <string name="status_in_progress">En cours</string>
+    <string name="status_resolved">Résolu</string>
+    <string name="status_rejected">Rejeté</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Mises à jour</string>
+    <string name="notif_channel_desc">Notifications de soumission et de suivi des signalements</string>
+    <string name="notif_submitted_title">Signalement envoyé</string>
+    <string name="notif_submitted_body">Votre signalement « %1$s » a été reçu (En attente).</string>
+    <string name="notif_status_title">Statut mis à jour</string>
+    <string name="notif_status_body">Le signalement « %1$s » est désormais : %2$s.</string>
+
+    <!-- About / Programmatic Activity -->
+    <string name="about_title">À propos de Signalement Citoyen</string>
+    <string name="about_subtitle">Projet universitaire Android (Java + SQLite + MVC)</string>
+    <string name="btn_back">Retour</string>
+</resources>

@@ -1,0 +1,16 @@
+CITIZEN REPORTING APP - USER MANUAL
+
+1. CITIZEN WORKFLOW
+- Sign in using your registered email and password (or demo account: citizen@city.gov / citizen123).
+- Tap "New Report" to submit an incident:
+  * Enter a clear title and select a category.
+  * Attach a photo using the Camera or Gallery.
+  * Tap "Get Current Location" for GPS coordinates or enter the address manually.
+- Track your reports on the home screen (Pending, In Progress, Resolved, Rejected).
+- Open any report to view details, open the location on a map, share it, or call the municipal hotline.
+
+2. ADMINISTRATOR WORKFLOW
+- Sign in with admin credentials (demo: admin@city.gov / admin123).
+- Filter all citizen reports by status using the top dropdown.
+- Open any report to update its status, add an official municipal note, or delete spam/duplicates.
+- Updating a status dispatches a local Android notification.

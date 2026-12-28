@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Citizen Report</string>
+    <string name="municipal_hotline_number">+15550100</string>
+
+    <!-- Login & Register -->
+    <string name="login_title">Citizen Reporting Portal</string>
+    <string name="login_subtitle">Report local issues and track municipal resolution</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_phone">Phone number</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_go_register">Create Citizen Account</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_about_manual">About &amp; User Manual</string>
+    <string name="login_demo_hint">Demo: citizen@city.gov / citizen123 | admin@city.gov / admin123</string>
+    <string name="err_empty_fields">Please fill in all required fields</string>
+    <string name="err_invalid_credentials">Invalid email or password</string>
+    <string name="err_email_exists">An account with this email already exists</string>
+    <string name="msg_register_success">Account created! You can now sign in.</string>
+    <string name="msg_welcome_user">Welcome, %1$s</string>
+
+    <!-- Dashboards -->
+    <string name="citizen_home_title">My Submitted Reports</string>
+    <string name="admin_dashboard_title">Municipal Admin Dashboard</string>
+    <string name="btn_new_report">New Report</string>
+    <string name="btn_logout">Logout</string>
+    <string name="label_filter_status">Filter by status:</string>
+    <string name="empty_reports">No reports found.</string>
+    <string name="msg_report_created_result">Report submitted successfully!</string>
+    <string name="msg_report_updated_result">Report updated successfully!</string>
+    <string name="msg_report_deleted_result">Report deleted.</string>
+
+    <!-- Create Report -->
+    <string name="create_report_title">Submit Incident Report</string>
+    <string name="hint_report_title">Incident title (e.g., Broken streetlight)</string>
+    <string name="label_category">Category</string>
+    <string name="hint_description">Describe the issue in detail</string>
+    <string name="btn_take_photo">Camera</string>
+    <string name="btn_pick_gallery">Gallery</string>
+    <string name="btn_get_location">Get Current Location</string>
+    <string name="hint_address">Address or location description</string>
+    <string name="label_coordinates">GPS: %1$.5f, %2$.5f</string>
+    <string name="label_coordinates_none">GPS: Not captured yet</string>
+    <string name="btn_submit_report">Submit Report</string>
+    <string name="msg_location_captured">GPS location captured</string>
+    <string name="msg_location_unavailable">GPS unavailable; enter address manually</string>
+    <string name="msg_permission_denied">Permission denied for this feature</string>
+    <string name="msg_no_app_available">No compatible app found on this device</string>
+
+    <!-- Report Detail -->
+    <string name="report_detail_title">Report Details</string>
+    <string name="label_reported_by">Reported by: %1$s</string>
+    <string name="label_date">Date: %1$s</string>
+    <string name="label_location">Location: %1$s</string>
+    <string name="label_admin_note">Municipal Note:</string>
+    <string name="label_no_admin_note">No municipal note yet.</string>
+    <string name="btn_call_municipality">Call Hotline</string>
+    <string name="btn_share_report">Share</string>
+    <string name="btn_view_map">View on Map</string>
+    <string name="admin_section_title">Administrator Actions</string>
+    <string name="hint_admin_note">Add official note or action taken</string>
+    <string name="btn_update_status">Update Status</string>
+    <string name="btn_delete_report">Delete Report</string>
+    <string name="dialog_delete_title">Delete Report</string>
+    <string name="dialog_delete_message">Are you sure you want to permanently delete this report?</string>
+    <string name="dialog_confirm">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="share_chooser_title">Share Report Summary</string>
+    <string name="share_template">Civic Report: %1$s (%2$s)\nStatus: %3$s\nLocation: %4$s\nDetails: %5$s</string>
+
+    <!-- Categories & Statuses -->
+    <string name="cat_road">Road Damage</string>
+    <string name="cat_streetlight">Streetlight</string>
+    <string name="cat_garbage">Garbage</string>
+    <string name="cat_water">Water Leak</string>
+    <string name="cat_other">Other</string>
+
+    <string name="status_all">All</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_resolved">Resolved</string>
+    <string name="status_rejected">Rejected</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Report Updates</string>
+    <string name="notif_channel_desc">Notifications for citizen report submissions and status updates</string>
+    <string name="notif_submitted_title">Report Submitted</string>
+    <string name="notif_submitted_body">Your report \"%1$s\" has been received and is Pending review.</string>
+    <string name="notif_status_title">Report Status Updated</string>
+    <string name="notif_status_body">Report \"%1$s\" is now %2$s.</string>
+
+    <!-- About / Programmatic Activity -->
+    <string name="about_title">About Citizen Report</string>
+    <string name="about_subtitle">University Mobile Development Project (Java + SQLite + MVC)</string>
+    <string name="btn_back">Back</string>
+</resources>

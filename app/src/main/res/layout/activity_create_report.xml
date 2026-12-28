@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/create_report_title"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etReportTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@color/color_surface"
+            android:hint="@string/hint_report_title"
+            android:inputType="textCapSentences"
+            android:padding="@dimen/spacing_md"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="@string/label_category"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="@dimen/text_caption" />
+
+        <Spinner
+            android:id="@+id/spCategory"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:background="@color/color_surface" />
+
+        <EditText
+            android:id="@+id/etReportDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@color/color_surface"
+            android:gravity="top"
+            android:hint="@string/hint_description"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:padding="@dimen/spacing_md"
+            android:textSize="@dimen/text_body" />
+
+        <ImageView
+            android:id="@+id/ivReportPhotoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/image_preview_height"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@color/color_surface"
+            android:contentDescription="@string/create_report_title"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_placeholder_photo" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnTakePhoto"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:text="@string/btn_take_photo"
+                android:textSize="@dimen/text_body" />
+
+            <Button
+                android:id="@+id/btnPickGallery"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_weight="1"
+                android:text="@string/btn_pick_gallery"
+                android:textSize="@dimen/text_body" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnGetLocation"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="@string/btn_get_location"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/tvCoordinates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:text="@string/label_coordinates_none"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="@dimen/text_caption" />
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:background="@color/color_surface"
+            android:hint="@string/hint_address"
+            android:inputType="textPostalAddress"
+            android:padding="@dimen/spacing_md"
+            android:textSize="@dimen/text_body" />
+
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:text="@string/btn_submit_report"
+            android:textSize="@dimen/text_subtitle" />
+    </LinearLayout>
+</ScrollView>
